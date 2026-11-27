@@ -856,7 +856,7 @@ ul {
   overflow: hidden;
   transition: transform 0.35s var(--ease), border-color 0.35s var(--ease),
     box-shadow 0.35s var(--ease);
-  animation: card-in 0.55s var(--ease) both;
+  animation: card-in 0.55s var(--ease) backwards;
   animation-delay: calc(var(--i, 0) * 45ms);
 }
 
