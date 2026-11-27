@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b0907"/>
+      <stop offset=".55" stop-color="#14100b"/>
+      <stop offset="1" stop-color="#211a10"/>
+    </linearGradient>
+    <radialGradient id="glow" cx=".3" cy=".3" r=".6">
+      <stop offset="0" stop-color="#f0c987" stop-opacity=".35"/>
+      <stop offset="1" stop-color="#f0c987" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="form" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f0c987"/>
+      <stop offset="1" stop-color="#c98b6b"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#bg)"/>
+  <rect width="1200" height="675" fill="url(#glow)"/>
+  <g transform="translate(812 300)">
+    <rect x="-170" y="-170" width="340" height="340" rx="86" fill="none" stroke="#f0c987" stroke-opacity=".18" transform="rotate(-12)"/>
+    <rect x="-128" y="-128" width="256" height="256" rx="64" fill="none" stroke="#f0c987" stroke-opacity=".34" transform="rotate(6)"/>
+    <rect x="-84" y="-84" width="168" height="168" rx="46" fill="url(#form)" fill-opacity=".12" stroke="#f0c987" stroke-opacity=".6" transform="rotate(-6)"/>
+    <circle cx="0" cy="0" r="12" fill="#f0c987"/>
+    <circle cx="0" cy="0" r="34" fill="none" stroke="#f0c987" stroke-opacity=".45"/>
+  </g>
+  <text x="62" y="486" font-family="Arial Black, Arial, sans-serif" font-size="112" font-weight="900" fill="#fff2da" letter-spacing="2">ФОРМА</text>
+  <text x="66" y="548" font-family="Consolas, monospace" font-size="16" fill="#d8b98e" letter-spacing="7">PWA · TRAINING · OFFLINE</text>
+  <text x="66" y="620" font-family="Arial, sans-serif" font-size="13" fill="#9c8462" letter-spacing="3">ТРЕНИРОВКИ И ПРИВЫЧКИ В КАРМАНЕ</text>
+</svg>

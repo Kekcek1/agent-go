@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>agent-go — каталог проектов: игры, учебные работы, эксперименты</title>
+  <meta name="description" content="Личный каталог проектов agent-go: браузерные игры, визуальная новелла, учебные кейсы и эксперименты. Всё открывается по ссылке — без установки.">
+  <meta name="theme-color" content="#05060c">
+  <meta name="color-scheme" content="dark">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="agent-go — каталог проектов">
+  <meta property="og:description" content="Игры, учебные работы и эксперименты в одном месте. Всё живёт в браузере.">
+  <meta property="og:image" content="https://kekcek1.github.io/agent-go/assets/img/yandex-mosaic.webp">
+  <meta property="og:url" content="https://kekcek1.github.io/agent-go/">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://kekcek1.github.io/agent-go/">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/russo-one-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/exo2-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/site.css">
+  <script src="assets/js/site.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#projects">Перейти к проектам</a>
+
+  <canvas id="stars" class="stars" aria-hidden="true"></canvas>
+  <div class="aurora" aria-hidden="true"><span></span><span></span><span></span></div>
+
+  <header class="site-header" data-header>
+    <div class="container header-inner">
+      <a class="brand" href="./" aria-label="agent-go — на главную">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 40 40" fill="none">
+            <circle cx="20" cy="20" r="12.4" stroke="currentColor" stroke-width="1.4" opacity=".45"/>
+            <ellipse cx="20" cy="20" rx="17.4" ry="6.8" transform="rotate(-28 20 20)" stroke="currentColor" stroke-width="1.4" opacity=".85"/>
+            <circle cx="31.4" cy="11" r="2.4" fill="currentColor"/>
+            <circle cx="20" cy="20" r="3.1" fill="currentColor"/>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <strong>agent-go</strong>
+          <small>каталог проектов</small>
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="Основная навигация">
+        <a href="#projects">Проекты</a>
+        <a class="nav-github" href="https://github.com/Kekcek1/agent-go" target="_blank" rel="noopener">
+          GitHub
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M14 4h6v6M20 4l-8 8"/>
+            <path d="M20 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1h5"/>
+          </svg>
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero container" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span> Личный каталог · 2026</p>
+        <h1 id="hero-title">Проекты,<br>которые <span class="text-grad">живут</span><br>в браузере.</h1>
+        <p class="hero-lead">
+          Игры, учебные работы и эксперименты. Всё открывается по ссылке —
+          без установки, аккаунтов и лишних шагов.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#projects">
+            Смотреть проекты
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M5 12h14M13 6l6 6-6 6"/>
+            </svg>
+          </a>
+          <a class="btn btn-ghost" href="https://kekcek1.github.io/gp/" target="_blank" rel="noopener">
+            Открыть новеллу
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M14 4h6v6M20 4l-8 8M20 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1h5"/>
+            </svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="hero-side">
+        <div class="hero-orbit" aria-hidden="true">
+          <span class="orbit-ring orbit-ring--outer"></span>
+          <span class="orbit-ring orbit-ring--mid"></span>
+          <span class="orbit-ring orbit-ring--inner"></span>
+          <span class="orbit-node orbit-node--a"></span>
+          <span class="orbit-node orbit-node--b"></span>
+          <span class="orbit-node orbit-node--c"></span>
+          <span class="orbit-core">
+            <svg viewBox="0 0 40 40" fill="none">
+              <circle cx="20" cy="20" r="12.4" stroke="currentColor" stroke-width="1.4" opacity=".45"/>
+              <ellipse cx="20" cy="20" rx="17.4" ry="6.8" transform="rotate(-28 20 20)" stroke="currentColor" stroke-width="1.4" opacity=".85"/>
+              <circle cx="31.4" cy="11" r="2.4" fill="currentColor"/>
+              <circle cx="20" cy="20" r="3.1" fill="currentColor"/>
+            </svg>
+          </span>
+        </div>
+
+        <dl class="hero-stats">
+          <div><dt>Проектов</dt><dd data-stat="total">12</dd></div>
+          <div><dt>Игр</dt><dd data-stat="games">8</dd></div>
+          <div><dt>Онлайн</dt><dd data-stat="online">10</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="catalog container" id="projects" aria-labelledby="catalog-title">
+      <div class="catalog-head">
+        <div>
+          <p class="eyebrow">Коллекция</p>
+          <h2 id="catalog-title">Все проекты</h2>
+        </div>
+        <p class="catalog-note">
+          Один <code>projects.json</code> — и новый проект уже в каталоге.
+          Без сборки и фреймворков.
+        </p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-field">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+            <circle cx="11" cy="11" r="6.5"/>
+            <path d="m16 16 4.5 4.5"/>
+          </svg>
+          <label class="visually-hidden" for="project-search">Поиск по проектам</label>
+          <input id="project-search" type="search" placeholder="Найти проект, жанр или тег…" autocomplete="off" spellcheck="false">
+          <kbd aria-hidden="true">/</kbd>
+        </div>
+
+        <div class="filters" role="group" aria-label="Фильтр по типу проекта">
+          <button type="button" class="chip is-active" data-filter="all" aria-pressed="true">
+            Все <span class="chip-count" data-count="all">12</span>
+          </button>
+          <button type="button" class="chip" data-filter="game" aria-pressed="false">
+            Игры <span class="chip-count" data-count="game">8</span>
+          </button>
+          <button type="button" class="chip" data-filter="study" aria-pressed="false">
+            Учебные <span class="chip-count" data-count="study">2</span>
+          </button>
+          <button type="button" class="chip" data-filter="experiment" aria-pressed="false">
+            Эксперименты <span class="chip-count" data-count="experiment">2</span>
+          </button>
+        </div>
+      </div>
+
+      <div class="results-bar">
+        <p class="results-count" data-result aria-live="polite">12 проектов</p>
+        <button type="button" class="reset-link" data-reset hidden>Сбросить фильтры</button>
+      </div>
+
+      <div class="project-grid" id="projects-grid" aria-busy="true">
+        <div class="card card--skeleton" aria-hidden="true"><div class="skeleton-media"></div><div class="skeleton-body"><span></span><span></span><span></span></div></div>
+        <div class="card card--skeleton" aria-hidden="true"><div class="skeleton-media"></div><div class="skeleton-body"><span></span><span></span><span></span></div></div>
+        <div class="card card--skeleton" aria-hidden="true"><div class="skeleton-media"></div><div class="skeleton-body"><span></span><span></span><span></span></div></div>
+        <div class="card card--skeleton" aria-hidden="true"><div class="skeleton-media"></div><div class="skeleton-body"><span></span><span></span><span></span></div></div>
+        <div class="card card--skeleton" aria-hidden="true"><div class="skeleton-media"></div><div class="skeleton-body"><span></span><span></span><span></span></div></div>
+        <div class="card card--skeleton" aria-hidden="true"><div class="skeleton-media"></div><div class="skeleton-body"><span></span><span></span><span></span></div></div>
+      </div>
+
+      <div class="empty-state" data-empty hidden>
+        <span class="empty-icon" aria-hidden="true">
+          <svg viewBox="0 0 40 40" fill="none">
+            <circle cx="17" cy="17" r="10" stroke="currentColor" stroke-width="1.6"/>
+            <path d="m25 25 9 9" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+            <path d="M13 17h8" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+          </svg>
+        </span>
+        <h3>Ничего не нашлось</h3>
+        <p>Попробуйте другой запрос или сбросьте фильтры.</p>
+        <button type="button" class="btn btn-primary" data-reset>Сбросить фильтры</button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 40 40" fill="none">
+            <circle cx="20" cy="20" r="12.4" stroke="currentColor" stroke-width="1.4" opacity=".45"/>
+            <ellipse cx="20" cy="20" rx="17.4" ry="6.8" transform="rotate(-28 20 20)" stroke="currentColor" stroke-width="1.4" opacity=".85"/>
+            <circle cx="31.4" cy="11" r="2.4" fill="currentColor"/>
+            <circle cx="20" cy="20" r="3.1" fill="currentColor"/>
+          </svg>
+        </span>
+        <span><strong>agent-go</strong><small>каталог проектов</small></span>
+      </div>
+      <p class="footer-note">Статический каталог на GitHub Pages. Данные — <a href="projects.json">projects.json</a>.</p>
+      <nav class="footer-nav" aria-label="Ссылки в подвале">
+        <a href="https://github.com/Kekcek1/agent-go" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://kekcek1.github.io/gp/" target="_blank" rel="noopener">Новелла</a>
+        <a href="#main">Наверх</a>
+      </nav>
+    </div>
+    <div class="container footer-bottom">
+      <span>© <span data-year>2026</span> agent-go</span>
+      <span>Сделано вручную · без фреймворков</span>
+    </div>
+  </footer>
+
+  <noscript>
+    <div class="nojs">
+      Для каталога нужен JavaScript. Проекты также доступны напрямую:
+      <a href="https://kekcek1.github.io/gp/">новелла</a>,
+      <a href="games/yandex/pulsebound/">Pulsebound</a>,
+      <a href="games/yandex/reef-glow/">Сияние рифа</a>,
+      <a href="games/yandex/astroshield/">Астрощит</a>,
+      <a href="games/yandex/starhook/">Звездолов</a>,
+      <a href="games/yandex/garden-of-rays/">Сад Лучей</a>.
+    </div>
+  </noscript>
+</body>
+</html>

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#060a0b"/>
+      <stop offset=".58" stop-color="#0a1013"/>
+      <stop offset="1" stop-color="#101a1c"/>
+    </linearGradient>
+    <radialGradient id="glow" cx=".22" cy=".38" r=".58">
+      <stop offset="0" stop-color="#6ee7d8" stop-opacity=".26"/>
+      <stop offset="1" stop-color="#6ee7d8" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="56" height="56" patternUnits="userSpaceOnUse">
+      <path d="M56 0H0V56" fill="none" stroke="#6ee7d8" stroke-opacity=".06"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="675" fill="url(#bg)"/>
+  <rect width="1200" height="675" fill="url(#grid)"/>
+  <rect width="1200" height="675" fill="url(#glow)"/>
+  <g font-family="Consolas, monospace" fill="#6ee7d8" opacity=".5">
+    <text x="836" y="176" font-size="120" font-weight="700">{</text>
+    <text x="1024" y="176" font-size="120" font-weight="700">}</text>
+  </g>
+  <g fill="none" stroke="#f0c987" stroke-opacity=".55">
+    <path d="M856 240h184M856 276h132M856 312h158M856 348h96"/>
+  </g>
+  <text x="62" y="470" font-family="Arial Black, Arial, sans-serif" font-size="104" font-weight="900" fill="#eafffb" letter-spacing="1">BATTLE</text>
+  <text x="62" y="566" font-family="Arial Black, Arial, sans-serif" font-size="104" font-weight="900" fill="none" stroke="#6ee7d8" stroke-opacity=".85" stroke-width="1.8" letter-spacing="3">CODE</text>
+  <text x="66" y="626" font-family="Consolas, monospace" font-size="16" fill="#8aa8a8" letter-spacing="6">SCHOOL 21 · IT-SPRINT 2025</text>
+</svg>
