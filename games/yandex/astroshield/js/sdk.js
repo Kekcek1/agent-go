@@ -71,6 +71,10 @@
       log("skip", "file protocol");
       return false;
     }
+    if (/(^|\.)github\.io$|^localhost$|^127\.0\.0\.1$/i.test(location.hostname)) {
+      log("skip", "static hosting");
+      return false;
+    }
     const loaded = await loadScript("/sdk.js", 8000);
     if (!loaded) {
       log("unavailable");
