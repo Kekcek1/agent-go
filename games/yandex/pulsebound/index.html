@@ -12,8 +12,12 @@
     <title>Pulsebound — бесконечная орбита</title>
     <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
     <link rel="stylesheet" href="css/style.css">
-    <!-- Yandex Games SDK. On Yandex hosting this relative path is served by the platform. -->
-    <script src="/sdk.js"></script>
+    <!-- Yandex Games SDK: only on Yandex hosting; GitHub Pages uses the local fallback. -->
+    <script>
+      if (!/(^|\.)github\.io$|^localhost$|^127\.0\.0\.1$/i.test(location.hostname)) {
+        document.write('<script src="/sdk.js"><\/script>');
+      }
+    </script>
 </head>
 <body>
 <noscript>

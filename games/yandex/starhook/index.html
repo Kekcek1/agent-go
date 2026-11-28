@@ -10,8 +10,12 @@
   <title>Звездолов — рыбалка на краю ночного неба</title>
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23070b16'/%3E%3Cpath d='M32 10l5 15 15 5-15 5-5 15-5-15-15-5 15-5z' fill='%23ffd479'/%3E%3C/svg%3E">
   <link rel="stylesheet" href="css/style.css">
-  <!-- Yandex Games SDK. В архиве для платформы путь должен быть относительным. -->
-  <script src="/sdk.js"></script>
+  <!-- Yandex Games SDK: only on Yandex hosting; GitHub Pages uses the local fallback. -->
+  <script>
+    if (!/(^|\.)github\.io$|^localhost$|^127\.0\.0\.1$/i.test(location.hostname)) {
+      document.write('<script src="/sdk.js"><\/script>');
+    }
+  </script>
 </head>
 <body>
   <div id="app">
