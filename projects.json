@@ -8,7 +8,11 @@
     "year": 2025,
     "url": "https://kekcek1.github.io/gp/",
     "preview": "assets/img/novela-scene.webp",
-    "tags": ["новелла", "хоррор", "Петербург"],
+    "tags": [
+      "новелла",
+      "хоррор",
+      "Петербург"
+    ],
     "featured": true
   },
   {
@@ -20,7 +24,11 @@
     "year": 2026,
     "url": "games/yandex/pulsebound/",
     "preview": "assets/img/pulsebound.webp",
-    "tags": ["аркада", "неон", "одна кнопка"],
+    "tags": [
+      "аркада",
+      "неон",
+      "одна кнопка"
+    ],
     "featured": false
   },
   {
@@ -32,7 +40,11 @@
     "year": 2026,
     "url": "games/yandex/reef-glow/",
     "preview": "assets/img/reef-glow.webp",
-    "tags": ["головоломка", "три в ряд", "океан"],
+    "tags": [
+      "головоломка",
+      "три в ряд",
+      "океан"
+    ],
     "featured": false
   },
   {
@@ -44,7 +56,11 @@
     "year": 2026,
     "url": "games/yandex/astroshield/",
     "preview": "assets/img/astroshield.webp",
-    "tags": ["аркада", "космос", "выживание"],
+    "tags": [
+      "аркада",
+      "космос",
+      "выживание"
+    ],
     "featured": false
   },
   {
@@ -56,7 +72,11 @@
     "year": 2026,
     "url": "games/yandex/starhook/",
     "preview": "assets/img/starhook.webp",
-    "tags": ["рыбалка", "атмосфера", "медитация"],
+    "tags": [
+      "рыбалка",
+      "атмосфера",
+      "медитация"
+    ],
     "featured": false
   },
   {
@@ -68,7 +88,11 @@
     "year": 2026,
     "url": "games/yandex/garden-of-rays/",
     "preview": "assets/img/garden-of-rays.webp",
-    "tags": ["головоломка", "свет", "уют"],
+    "tags": [
+      "головоломка",
+      "свет",
+      "уют"
+    ],
     "featured": false
   },
   {
@@ -80,7 +104,11 @@
     "year": 2026,
     "url": "https://kekcek1.github.io/embershift/",
     "preview": "assets/img/covers/embershift.svg",
-    "tags": ["рогалик", "выживание", "тепло"],
+    "tags": [
+      "рогалик",
+      "выживание",
+      "тепло"
+    ],
     "featured": false
   },
   {
@@ -92,7 +120,11 @@
     "year": 2026,
     "url": "https://kekcek1.github.io/astra-game/",
     "preview": "assets/img/covers/astra.svg",
-    "tags": ["сборник", "головоломка", "космос"],
+    "tags": [
+      "сборник",
+      "головоломка",
+      "космос"
+    ],
     "featured": false
   },
   {
@@ -104,7 +136,11 @@
     "year": 2026,
     "url": "https://kekcek1.github.io/forma-pwa/",
     "preview": "assets/img/covers/forma.svg",
-    "tags": ["PWA", "тренировки", "офлайн"],
+    "tags": [
+      "PWA",
+      "тренировки",
+      "офлайн"
+    ],
     "featured": false
   },
   {
@@ -116,31 +152,11 @@
     "year": 2025,
     "url": "https://kekcek1.github.io/opencode-telegram-panel/",
     "preview": "assets/img/covers/opencode.svg",
-    "tags": ["OpenCode", "Telegram", "инструменты"],
-    "featured": false
-  },
-  {
-    "id": "school21-case",
-    "title": "School 21 — кейс Uchi-Tech",
-    "description": "Учебный кейс для School 21: решение хакатона Uchi-Tech 2024, код и разбор задачи в репозитории.",
-    "type": "study",
-    "status": "GitHub",
-    "year": 2024,
-    "url": "https://github.com/TolyanL/school21-case",
-    "preview": "assets/img/covers/school21.svg",
-    "tags": ["School 21", "хакатон", "2024"],
-    "featured": false
-  },
-  {
-    "id": "case-battlecode",
-    "title": "School 21 — кейс BattleCode",
-    "description": "Учебный кейс для School 21: решение хакатона IT-Sprint 2025, код и материалы в репозитории.",
-    "type": "study",
-    "status": "GitHub",
-    "year": 2025,
-    "url": "https://github.com/TolyanL/case-battlecode",
-    "preview": "assets/img/covers/battlecode.svg",
-    "tags": ["School 21", "хакатон", "2025"],
+    "tags": [
+      "OpenCode",
+      "Telegram",
+      "инструменты"
+    ],
     "featured": false
   }
 ]
