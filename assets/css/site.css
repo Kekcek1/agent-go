@@ -1597,9 +1597,8 @@ ul {
 
   .filters {
     gap: 6px;
-    overflow-x: auto;
-    scrollbar-width: none;
-    -ms-overflow-style: none;
+    flex-wrap: wrap;
+    overflow: visible;
     padding-bottom: 2px;
   }
 
